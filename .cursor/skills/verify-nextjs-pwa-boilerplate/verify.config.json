@@ -1,0 +1,28 @@
+{
+  "app": "nextjs-pwa-boilerplate",
+  "defaultPort": 4711,
+  "forbiddenPorts": [
+    3000,
+    3002
+  ],
+  "forbiddenReason": "default Next dev ports",
+  "cwd": ".",
+  "build": [
+    "bash",
+    "-c",
+    "[ -d node_modules ] || npm ci --no-audit --no-fund; npm run build"
+  ],
+  "serve": [
+    "npx",
+    "next",
+    "start",
+    "--hostname",
+    "127.0.0.1",
+    "--port",
+    "{port}"
+  ],
+  "basePath": "/",
+  "readyPath": "/",
+  "readyIncludes": "Notification settings check",
+  "env": {}
+}
